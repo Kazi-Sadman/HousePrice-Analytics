@@ -1,0 +1,22 @@
+{
+  "best_model": "Linear Regression",
+  "n_train": 436,
+  "n_test": 110,
+  "metrics": {
+    "Linear Regression": {
+      "RMSE": 15474.6959,
+      "MAE": 10750.4882,
+      "R2": 0.6416
+    },
+    "Random Forest": {
+      "RMSE": 16480.2714,
+      "MAE": 12041.0891,
+      "R2": 0.5935
+    },
+    "Gradient Boosting": {
+      "RMSE": 15565.7753,
+      "MAE": 11623.3162,
+      "R2": 0.6373
+    }
+  }
+}
